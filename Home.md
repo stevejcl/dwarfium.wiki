@@ -12,27 +12,26 @@ This application connects to the DWARF telescope and integrates with Stellarium 
 
 You can find the documentation [here](https://tinyurl.com/Dwarfium).
 
-![Screenshot of Stellarium and app](images/ScreenShot.png)
-
+![Screenshot of Dwarfium](https://github.com/stevejcl/dwarfium/blob/apiV2/images/ScreenShot.png)
 ## Features
 
 ### DWARF Session Data
 
 You can access and download your session data for inspection.
 
-![Screenshot of session data](images/session-data.png)
+![Screenshot of session data](https://github.com/stevejcl/dwarfium/raw/apiV2/images/session-data.png)
 
 ### DWARF Camera
 
 You can control the telescope just as you would with the official app.
 
-![Screenshot of camera control](images/camera.png)
+![Screenshot of camera control](https://github.com/stevejcl/dwarfium/raw/apiV2/images/camera.png)
 
 ### Automated Updates for Application Versions
 
 The desktop application is available for Windows, macOS, and Linux.
 
-![Screenshot of updates](images/updates.png)
+![Screenshot of updates](https://github.com/stevejcl/dwarfium/raw/apiV2/images/updates.png)
 
 ### macOS Support
 
