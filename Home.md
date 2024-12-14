@@ -122,3 +122,10 @@ The Stellarium remote control plugin starts a web server that allows access to t
 This app connects to `/api/main/status` and parses the returned data to get the object's name, right ascension, and declination. It then sends a go-to command to the DWARF with the right ascension, declination, latitude, and longitude data via the DWARF API.
 
 The desktop app wraps the web service in a windowed environment. Rust provides the web service and serves the pages.
+
+## Installation: Detailed Procedure
+
+### Link to Latest Version
+[For Web Server Version: Linux and Windows](https://github.com/stevejcl/dwarfium/releases/latest)
+
+[For Windows Version](https://github.com/stevejcl/dwarfium/releases/download/app-v2.5.0/Dwarfium_2.5.0_x64-setup.exe)
