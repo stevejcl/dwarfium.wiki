@@ -129,3 +129,27 @@ The desktop app wraps the web service in a windowed environment. Rust provides t
 [For Web Server Version: Linux and Windows](https://github.com/stevejcl/dwarfium/releases/latest)
 
 [For Windows Version](https://github.com/stevejcl/dwarfium/releases/download/app-v2.5.0/Dwarfium_2.5.0_x64-setup.exe)
+
+### Web Server Version
+
+1. There are two versions, one for Windows (Dwarfium-Win) and one for Linux
+
+2. Unzip the file. A `Dwarfium` directory will be created. The website is a static HTML site (HTML, JavaScript, and CSS), so it should work on any OS that can run a browser and a web server.
+
+3. There is a script inside the `Dwarfium` directory that launch a Python's web server and necessary tools.
+
+   On Linux
+
+   ```bash
+   cd Dwarfium
+   ./launch-tools
+   ```
+
+   On Windows
+
+   ```cmd
+   cd Dwarfium
+   ./launch-tools.bat
+   ```
+
+4. Visit the site in a browser. If you're using the script, visit [localhost:8000](http://localhost:8000/).
